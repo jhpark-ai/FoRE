@@ -1,4 +1,4 @@
-# Foveal Re-Encoding for Frozen Backbones - README
+# Foveal Re-Encoding for Frozen Backbones
 
 Official PyTorch implementation of
 
