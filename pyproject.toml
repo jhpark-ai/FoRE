@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fore"
+version = "0.1.0"
+description = "Foveal Re-Encoding for Frozen Backbones"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Junghwan Park", email = "junghwan@telepix.net"}]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "torchvision", "pillow"]
+
+[tool.setuptools]
+packages = ["fore"]
