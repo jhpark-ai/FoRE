@@ -74,14 +74,25 @@ Backbones are `dinov3_vitl16`, `dinov2_vitl14`, `franca_vitl14` and `radio_v2.5-
 
 ### Checkpoints
 
-The modulators evaluated in the paper (9.2M parameters each) are included in [checkpoints](checkpoints), with their hashes in [checkpoints/SHA256SUMS](checkpoints/SHA256SUMS):
+The modulators evaluated in the paper (9.2M parameters each) are attached to the [v1.0 release](https://github.com/jhpark-ai/FoRE/releases/tag/v1.0):
 
 | Checkpoint | Backbone | View | Steps |
 |---|---|---|---|
-| `fore_dinov3_vitl16.pth` | DINOv3 ViT-L/16 | 512² | 24k |
-| `fore_dinov2_vitl14.pth` | DINOv2 ViT-L/14 | 448² | 12k |
-| `fore_franca_vitl14.pth` | Franca ViT-L/14 | 448² | 12k |
-| `fore_radio_vitl16.pth` | RADIO v2.5 ViT-L/16 | 512² | 12k |
+| [`fore_dinov3_vitl16.pth`](https://github.com/jhpark-ai/FoRE/releases/download/v1.0/fore_dinov3_vitl16.pth) | DINOv3 ViT-L/16 | 512² | 24k |
+| [`fore_dinov2_vitl14.pth`](https://github.com/jhpark-ai/FoRE/releases/download/v1.0/fore_dinov2_vitl14.pth) | DINOv2 ViT-L/14 | 448² | 12k |
+| [`fore_franca_vitl14.pth`](https://github.com/jhpark-ai/FoRE/releases/download/v1.0/fore_franca_vitl14.pth) | Franca ViT-L/14 | 448² | 12k |
+| [`fore_radio_vitl16.pth`](https://github.com/jhpark-ai/FoRE/releases/download/v1.0/fore_radio_vitl16.pth) | RADIO v2.5 ViT-L/16 | 512² | 12k |
+
+To place all four in `checkpoints/` and verify them:
+
+```bash
+mkdir -p checkpoints && cd checkpoints
+for f in fore_dinov3_vitl16 fore_dinov2_vitl14 fore_franca_vitl14 fore_radio_vitl16; do
+  wget https://github.com/jhpark-ai/FoRE/releases/download/v1.0/$f.pth
+done
+wget https://github.com/jhpark-ai/FoRE/releases/download/v1.0/SHA256SUMS
+sha256sum -c SHA256SUMS
+```
 
 ### License
 
