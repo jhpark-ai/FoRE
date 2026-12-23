@@ -99,3 +99,17 @@ sha256sum -c SHA256SUMS
 ### License
 
 The code is released under the MIT License. The checkpoints are modulators trained on the features of third-party backbones and also follow the license of each backbone (the DINOv3 License for DINOv3, Apache 2.0 for DINOv2, the Franca RESEARCH-ONLY RAIL-AMS model license for Franca, and the NVIDIA Source Code License-NC for RADIO).
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{park2027fore,
+  title={Foveal Re-Encoding for Frozen Backbones},
+  author={Park, Junghwan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  note={arXiv:2612.36428}
+}
+```
